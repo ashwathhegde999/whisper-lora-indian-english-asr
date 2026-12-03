@@ -1,0 +1,36 @@
+# ---- datasets and audio (licensed: never commit) ----
+*.wav
+*.flac
+*.mp3
+*.tar.gz
+*.zip
+raw_data/
+processed_*_dataset/
+
+# ---- models and training artifacts ----
+*_checkpoints/
+*_final/
+fold*_final/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# ---- caches and large or data-derived outputs ----
+cache/
+cv_all_predictions.csv
+spire_all_predictions.csv
+eval_*.csv
+train_texts_*.csv
+cv_folds.csv
+
+# ---- python / notebooks ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- secrets ----
+.env
+*token*

@@ -1,0 +1,25 @@
+# Core Data Processing
+numpy>=1.26.0
+pandas>=2.0.0
+pyarrow>=17.0.0
+num2words>=0.5.14
+
+# Audio Processing & IO
+soundfile>=0.13.0
+librosa>=0.11.0
+
+# Deep Learning, LoRA Fine-Tuning & ASR Models
+torch>=2.4.0
+transformers>=4.46.0
+datasets>=3.0.0
+peft>=0.13.0
+accelerate>=1.0.0
+
+# Evaluation, Metrics & Visualisation
+jiwer>=4.0.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Utilities
+tqdm>=4.70.0
+packaging>=24.0

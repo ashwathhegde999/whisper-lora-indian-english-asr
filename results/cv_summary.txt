@@ -1,0 +1,31 @@
+================================================================
+OUT-OF-FOLD RESULTS (5 of 5 folds evaluated; 33,995 clips scored once each)
+================================================================
+Svarah             n=2219   Whisper-Base  15.22% | LoRA  14.49% | change -0.73 pts (negative = LoRA better)
+                   95% interval of the IMPROVEMENT (baseline minus LoRA; bootstrap over 53 groups): [+0.20, +1.32] pts; LoRA better in 100% of resamples
+IITM               n=31776  Whisper-Base  38.34% | LoRA  29.47% | change -8.87 pts (negative = LoRA better)
+                   95% interval of the IMPROVEMENT (baseline minus LoRA; bootstrap over 921 groups): [+8.31, +9.96] pts; LoRA better in 100% of resamples
+All clips pooled   n=33995  Whisper-Base  36.76% | LoRA  28.45% | change -8.31 pts (negative = LoRA better)
+
+Average over Svarah languages (each language counts equally): Whisper-Base 15.05% | LoRA 14.28%
+Languages where LoRA is lower: 14 of 19
+
+Svarah split by whether the sentence was in that fold's training text:
+  sentence seen in training   n=303   Whisper-Base  32.28% | LoRA  12.97%
+  sentence NEVER seen         n=1916  Whisper-Base  14.96% | LoRA  14.51%
+
+Per-fold WER (consistency check):
+dataset  fold  clips  baseline_wer  lora_wer
+   iitm     0  24759         42.78     33.94
+   iitm     1   1827         22.12     14.83
+   iitm     2   1730         21.65     11.52
+   iitm     3   1730         19.49     10.25
+   iitm     4   1730         21.05     11.72
+ svarah     0    444         12.46     12.37
+ svarah     1    445         15.49     14.46
+ svarah     2    446         15.61     15.47
+ svarah     3    442         17.37     15.98
+ svarah     4    442         15.14     14.07
+
+Prediction length / reference length (1.0 ideal): baseline 1.01 | LoRA 0.99
+Chart saved: G:\My Drive\Indian_English_ASR (1)\cv_whisper_lora\results\cv_wer_by_language_chart.png

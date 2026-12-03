@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="t d">
+  <title id="t">Whisper-LoRA Indian English ASR</title>
+  <desc id="d">A speech waveform made of blue bars, each with a small orange cap that stands for a LoRA adapter on a frozen base model.</desc>
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+  <g transform="translate(0,-14)">
+    <!-- base model: blue waveform bars -->
+    <g fill="#2a78d6">
+      <rect x="64"  y="226" width="28" height="56"  rx="6"/>
+      <rect x="106" y="196" width="28" height="116" rx="6"/>
+      <rect x="148" y="156" width="28" height="196" rx="6"/>
+      <rect x="190" y="116" width="28" height="276" rx="6"/>
+      <rect x="232" y="86"  width="28" height="336" rx="6"/>
+      <rect x="274" y="126" width="28" height="256" rx="6"/>
+      <rect x="316" y="166" width="28" height="176" rx="6"/>
+      <rect x="358" y="206" width="28" height="96"  rx="6"/>
+      <rect x="400" y="230" width="28" height="48"  rx="6"/>
+    </g>
+    <!-- LoRA adapters: small orange caps on the bars -->
+    <g fill="#eb6834">
+      <rect x="64"  y="212" width="28" height="10" rx="5"/>
+      <rect x="106" y="182" width="28" height="10" rx="5"/>
+      <rect x="148" y="142" width="28" height="10" rx="5"/>
+      <rect x="190" y="102" width="28" height="10" rx="5"/>
+      <rect x="232" y="72"  width="28" height="10" rx="5"/>
+      <rect x="274" y="112" width="28" height="10" rx="5"/>
+      <rect x="316" y="152" width="28" height="10" rx="5"/>
+      <rect x="358" y="192" width="28" height="10" rx="5"/>
+      <rect x="400" y="216" width="28" height="10" rx="5"/>
+    </g>
+  </g>
+  <text x="256" y="462" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f1f5f9" letter-spacing="1">Whisper-LoRA</text>
+</svg>
